@@ -1,0 +1,24 @@
+# robots.txt for Tomohisa Miyagami Resume Website
+# Allow all search engines
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+# Baidu specific (Chinese search engine)
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
